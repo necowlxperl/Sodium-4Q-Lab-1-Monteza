@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My first webpage</title>
+        <meta charset="UTF-8">
+        <meta name="author" content="liog">
+    </head>
+
+    <body>
+      <form name="checkout-form" action="checkout.html" onsubmit="return validateForm();">
+        <label for="buyer">Enter Name:</label>
+        <input type="text" name="buyer" id="buyer" required>
+        <br>
+
+        <h3>Pick at least 2 items that you want to buy: </h3>
+        <p> chocolate - 150Php </p>
+        <p> ramen - 200Php </p>
+        <p> coke - 55Php </p>
+        <p> chips - 35Php </p>
+        
+
+        <h3>Enter the price of your item:</h3>
+
+        <label for="firstItem">First Item:</label>
+        <input type="text" name="firstItem" id="firstItem" required>
+        <br>
+
+        <label for="secondItem">Second Item:</label>
+        <input type="text" name="secondItem" id="secondItem" required>
+        <br>
+
+        <h3>Enter your payment:</h3>
+
+        <label for="payment">Enter amount:</label>
+        <input type="text" name="payment" id="payment" required>
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+
+      <script src="index.js"></script>
+    </body>
+</html>
